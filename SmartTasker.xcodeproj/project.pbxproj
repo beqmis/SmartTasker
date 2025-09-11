@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DAC4C97F2E70AD5B0074A2BA /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = DAC4C97E2E70AD5B0074A2BA /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		DA0186622E6AE12200D7CC65 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -22,6 +26,19 @@
 			remoteInfo = SmartTasker;
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DAC4C9832E70AD6F0074A2BA /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		DA01864B2E6AE11F00D7CC65 /* SmartTasker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartTasker.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -65,6 +82,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DAC4C97F2E70AD5B0074A2BA /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,6 +109,7 @@
 				DA01864D2E6AE11F00D7CC65 /* SmartTasker */,
 				DA0186642E6AE12200D7CC65 /* SmartTaskerTests */,
 				DA01866E2E6AE12200D7CC65 /* SmartTaskerUITests */,
+				DAC4C97D2E70AD5B0074A2BA /* Frameworks */,
 				DA01864C2E6AE11F00D7CC65 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -105,6 +124,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		DAC4C97D2E70AD5B0074A2BA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -115,6 +141,7 @@
 				DA0186472E6AE11F00D7CC65 /* Sources */,
 				DA0186482E6AE11F00D7CC65 /* Frameworks */,
 				DA0186492E6AE11F00D7CC65 /* Resources */,
+				DAC4C9832E70AD6F0074A2BA /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -125,6 +152,7 @@
 			);
 			name = SmartTasker;
 			packageProductDependencies = (
+				DAC4C97E2E70AD5B0074A2BA /* SnapKit */,
 			);
 			productName = SmartTasker;
 			productReference = DA01864B2E6AE11F00D7CC65 /* SmartTasker.app */;
@@ -208,6 +236,9 @@
 			);
 			mainGroup = DA0186422E6AE11F00D7CC65;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DAC4C9592E70AAE30074A2BA /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DA01864C2E6AE11F00D7CC65 /* Products */;
 			projectDirPath = "";
@@ -289,6 +320,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAZBD795D4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SmartTasker/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -316,6 +348,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YAZBD795D4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SmartTasker/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -563,6 +596,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DAC4C9592E70AAE30074A2BA /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DAC4C97E2E70AD5B0074A2BA /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DAC4C9592E70AAE30074A2BA /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DA0186432E6AE11F00D7CC65 /* Project object */;
 }
